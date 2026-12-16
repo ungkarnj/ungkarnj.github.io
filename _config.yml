@@ -1,4 +1,3 @@
----
 title: DR Ungkarn Jarujareet
 timezone: UTC
 collections:
@@ -9,7 +8,10 @@ collections:
     title: Uploads
     output: false
 logo: logo.jpg
-github: is\_project\_page:false
+github: [metadata]
 theme: jekyll-theme-minimal
 plugins:
-- jekyll-seo-tag
+  - jekyll-seo-tag
+
+kramdown:
+  parse_block_html: true
