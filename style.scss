@@ -1,164 +1,230 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+/* App Root Container & Variables */
+:root {
+  --bg-main: #f8fafc;
+  --card-bg: #ffffff;
+  --text-primary: #0f172a;    /* Slate 900 */
+  --text-secondary: #475569;  /* Slate 600 - เพิ่มความเข้มให้อ่านบทคัดย่อง่ายขึ้น */
+  --accent: #2563eb;          /* Royal Blue */
+  --accent-light: #eff6ff;
+  --accent-hover: #1d4ed8;
+  --border-color: #e2e8f0;    /* ปรับเส้นขอบให้คมขึ้นเล็กน้อย */
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 16px 36px -4px rgba(15, 23, 42, 0.08);
+  --radius-card: 24px;        /* ปรับมุมให้มีความเป็นแอปพรีเมียมมากขึ้น */
+  --radius-pill: 999px;
+  
+  /* ตัวแปรสีเพิ่มเติมสำหรับอุตสาหกรรม / บทความวิจัย */
+  --tag-bg: #f1f5f9;
+  --tag-text: #475569;
+}
 
-<style>
-  /* App Root Container */
-  :root {
-    --bg-main: #f8fafc;
-    --card-bg: #ffffff;
-    --text-primary: #0f172a;
-    --text-secondary: #64748b;
-    --accent: #2563eb;
-    --accent-light: #eff6ff;
-    --border-color: #f1f5f9;
-    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
-    --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
-    --radius-card: 20px;
-    --radius-pill: 999px;
-  }
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.62;
+  margin: 0;
+  padding: 0 20px 60px 20px;
+  max-width: 768px; /* Smartphone app layout width */
+  margin-left: auto;
+  margin-right: auto;
+  -webkit-tap-highlight-color: transparent;
+}
 
-  body {
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: var(--bg-main);
-    color: var(--text-primary);
-    line-height: 1.6;
-    margin: 0;
-    padding: 0 16px 40px 16px;
-    max-width: 768px; /* Smartphone app layout width */
-    margin-left: auto;
-    margin-right: auto;
-    -webkit-tap-highlight-color: transparent;
-  }
+/* App Navigation Bar (Sticky Top Header) */
+.app-header {
+  position: sticky;
+  top: 16px;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  border-radius: var(--radius-pill);
+  padding: 6px 12px;
+  margin-top: 16px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  transition: all 0.3s ease;
+}
 
-  /* App Navigation Bar (Sticky Top Header) */
-  .app-header {
-    position: sticky;
-    top: 12px;
-    z-index: 100;
-    background: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-pill);
-    padding: 8px 16px;
-    margin-top: 12px;
-    margin-bottom: 24px;
-    box-shadow: var(--shadow-sm);
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-  }
+.app-header a {
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
 
-  .app-header a {
-    text-decoration: none;
-    color: var(--text-secondary);
-    font-weight: 600;
-    font-size: 0.9rem;
-    padding: 8px 16px;
-    border-radius: var(--radius-pill);
-    transition: all 0.2s ease;
-  }
+.app-header a.active, .app-header a:hover {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
 
-  .app-header a.active, .app-header a:hover {
-    background: var(--accent);
-    color: #ffffff;
-  }
+/* Page Title Header */
+.app-title-section {
+  margin-bottom: 32px;
+  padding: 0 8px;
+  text-align: left;
+}
 
-  /* Page Title Header */
-  .app-title-section {
-    margin-bottom: 24px;
-    padding: 0 8px;
-  }
+.app-title-section h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 10px 0;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 
-  .app-title-section h1 {
-    font-size: 2rem;
-    font-weight: 800;
-    letter-spacing: -0.03em;
-    margin: 0 0 6px 0;
-    color: var(--text-primary);
-  }
+.app-title-section p {
+  color: var(--text-secondary);
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
 
-  .app-title-section p {
-    color: var(--text-secondary);
-    margin: 0;
-    font-size: 0.95rem;
-  }
+/* Modern Card Design */
+.app-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-card);
+  padding: 24px;
+  margin-bottom: 28px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+}
 
-  /* Modern Card Design */
-  .app-card {
-    background: var(--card-bg);
-    border-radius: var(--radius-card);
-    padding: 20px;
-    margin-bottom: 20px;
-    border: 1px solid var(--border-color);
-    box-shadow: var(--shadow-sm);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
+.app-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: #cbd5e1;
+}
 
-  .app-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
-  }
+.card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #f1f5f9;
+}
 
-  .card-img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 14px;
-    margin-bottom: 16px;
-  }
+/* Badges & Research Tags */
+.card-badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
 
-  .card-badge-group {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-bottom: 10px;
-  }
+.badge {
+  background: var(--accent-light);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: all 0.2s ease;
+}
 
-  .badge {
-    background: var(--accent-light);
-    color: var(--accent);
-    font-size: 0.75rem;
-    font-weight: 700;
-    padding: 4px 10px;
-    border-radius: var(--radius-pill);
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
-  }
+.badge:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
 
-  .card-title {
-    font-size: 1.25rem;
-    font-weight: 700;
-    margin: 0 0 8px 0;
-    line-height: 1.3;
-    color: var(--text-primary);
-  }
+.card-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin: 0 0 12px 0;
+  line-height: 1.35;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
 
-  .card-text {
-    font-size: 0.92rem;
-    color: var(--text-secondary);
-    margin-bottom: 16px;
-  }
+.card-text {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
 
-  /* Action Buttons / DOI Links */
-  .app-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: #f1f5f9;
-    color: #334155;
-    font-weight: 600;
-    font-size: 0.85rem;
-    padding: 10px 16px;
-    border-radius: 12px;
-    text-decoration: none;
-    transition: all 0.2s ease;
-  }
+.card-text p {
+  margin: 0 0 12px 0;
+}
 
-  .app-btn:hover {
-    background: var(--accent);
-    color: #ffffff;
-  }
-</style>
+.card-text p:last-child {
+  margin-bottom: 0;
+}
 
+.card-text strong {
+  color: var(--accent);
+}
+
+/* Publication Section inside Card */
+.pub-block {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--border-color);
+  font-size: 0.86rem;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.pub-block strong {
+  color: var(--text-primary);
+}
+
+.pub-list-item {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 12px;
+}
+
+.pub-list-item::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+/* Action Buttons / DOI Links */
+.app-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #f1f5f9;
+  color: #334155;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+}
+
+.app-btn:hover {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+.app-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
