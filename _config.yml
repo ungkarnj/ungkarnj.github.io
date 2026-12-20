@@ -1,18 +1,5 @@
-title: "Dr. Ungkarn Jarujareet"
-baseurl: ""
+title: DR Ungkarn Jarujareet
 timezone: UTC
-lang: en
-
-logo: "/logo.jpg"
-
-author:
-  name: "Dr. Ungkarn Jarujareet"
-
-theme: jekyll-theme-minimal
-
-plugins:
-  - jekyll-seo-tag
-
 collections:
   posts:
     title: Posts
@@ -20,19 +7,11 @@ collections:
   uploads:
     title: Uploads
     output: false
-
-markdown: kramdown
+logo: logo.jpg
+github: [metadata]
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
 
 kramdown:
-  input: GFM
   parse_block_html: true
-
-sass:
-  style: compressed
-
-exclude:
-  - README.md
-  - Gemfile
-  - Gemfile.lock
-  - node_modules
-  - vendor
