@@ -459,9 +459,9 @@ layout: null
       <div class="container">
         <div class="section-heading">
           <div class="eyebrow">Research</div>
-          <h2>Measurement meets computation.</h2>
+          <h2>Research areas.</h2>
           <p class="muted">
-            Core research themes led as first author across peer-reviewed journal articles.
+            Core research themes.
           </p>
         </div>
 
