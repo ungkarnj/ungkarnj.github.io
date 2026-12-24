@@ -666,7 +666,7 @@ layout: null
       <div class="container hero-grid">
         <div>
           <div class="eyebrow hero-anim" style="--hero-delay: 40ms">
-            Academic portfolio Â· NECTEC, Thailand
+            Academic portfolio &middot; NECTEC, Thailand
           </div>
           <h1 class="hero-anim" style="--hero-delay: 120ms">
             Dr. Ungkarn<br>Jarujareet
@@ -687,16 +687,16 @@ layout: null
             </a>
             <a href="https://orcid.org/0000-0002-3593-5733" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-orcid"/></svg>
-              ORCID
+              ORCID &#8599;
             </a>
             <a href="https://scholar.google.com/citations?hl=en&user=ZaeqYrwAAAAJ" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-scholar"/></svg>
-              Google Scholar
+              Google Scholar &#8599;
             </a>
           </div>
 
           <div class="actions hero-anim" style="--hero-delay: 440ms">
-            <a class="button" href="#publications">Explore publications â†’</a>
+            <a class="button" href="#publications">Explore publications &rarr;</a>
             <a class="button secondary" href="#about">About the researcher</a>
           </div>
         </div>
@@ -755,7 +755,7 @@ layout: null
             <h3>DeepDDM &amp; clinical blood diagnostics</h3>
             <p>
               Deep-learning-assisted differential dynamic microscopy for
-              micro-volume fluid rheology and automated Î²-thalassemia
+              micro-volume fluid rheology and automated &beta;-thalassemia
               classification from image structure functions.
             </p>
           </article>
@@ -787,7 +787,7 @@ layout: null
           <label class="search-label" for="publication-search">
             Search publications
             <input id="publication-search" class="search-input" type="search"
-              placeholder="Title, author, venue, quartile, or yearâ€¦">
+              placeholder="Title, author, venue, quartile, or year&hellip;">
           </label>
         </div>
 
@@ -818,11 +818,11 @@ layout: null
         <div class="actions reveal">
           <a class="button secondary" href="https://orcid.org/0000-0002-3593-5733" target="_blank" rel="noopener noreferrer">
             <svg class="icon" aria-hidden="true"><use href="#icon-orcid"/></svg>
-            ORCID Profile
+            ORCID Profile &#8599;
           </a>
           <a class="button secondary" href="https://scholar.google.com/citations?hl=en&user=ZaeqYrwAAAAJ" target="_blank" rel="noopener noreferrer">
             <svg class="icon" aria-hidden="true"><use href="#icon-scholar"/></svg>
-            Google Scholar
+            Google Scholar &#8599;
           </a>
         </div>
       </div>
@@ -890,7 +890,7 @@ layout: null
         </div>
 
         <article class="grant reveal">
-          <div class="grant-year">2024-2026</div>
+          <div class="grant-year">2024&ndash;2026</div>
           <div>
             <h3>TRF Grant for New Researchers</h3>
             <p class="muted">National Research Council of Thailand (NRCT)</p>
@@ -906,7 +906,7 @@ layout: null
 
   <footer>
     <div class="container footer-content">
-      <span>Dr. Ungkarn Jarujareet Â· Academic Portfolio</span>
+      <span>Dr. Ungkarn Jarujareet &middot; Academic Portfolio</span>
       <div class="footer-links">
         <a href="mailto:ungkarn.jarujareet@nectec.or.th">
           <svg class="icon" aria-hidden="true"><use href="#icon-email"/></svg>
@@ -920,7 +920,7 @@ layout: null
           <svg class="icon" aria-hidden="true"><use href="#icon-scholar"/></svg>
           Google Scholar
         </a>
-        <a href="#home">Back to top â†‘</a>
+        <a href="#home">Back to top &uarr;</a>
       </div>
     </div>
   </footer>
@@ -934,7 +934,6 @@ layout: null
         authors: "Jarujareet, U., Panumasvavat, J., Khoomrung, S., & Jariyasopit, N.",
         venue: "Powder Technology, 488, 123587.",
         doi: "10.1016/j.powtec.2026.123587",
-        metricsYear: "2025*",
         quartile: "Q1",
         impactFactor: "5.5",
         citeScore: "9.2"
@@ -946,7 +945,6 @@ layout: null
         authors: "Lwin, N. T., Boonkanokwong, V., Phongsopitanun, W., Jarujareet, U., Muangsanit, P., Areecheewakul, S., Chatchawalsaisin, J., & Nimmano, N.",
         venue: "OpenNano, 100326.",
         doi: "10.1016/j.onano.2026.100326",
-        metricsYear: "2025*",
         quartile: "Q1",
         citeScore: "17.3"
       },
@@ -957,7 +955,6 @@ layout: null
         authors: "Jarujareet, U., & Koonyosying, P.",
         venue: "Sensors and Actuators A: Physical, 117372.",
         doi: "10.1016/j.sna.2025.117372",
-        metricsYear: "2025*",
         quartile: "Q1",
         impactFactor: "4.9",
         citeScore: "8.2"
@@ -969,7 +966,6 @@ layout: null
         authors: "Jarujareet, U., Wiratchawa, K., Petiwathayakorn, T., Koonyosying, P., Hantrakool, S., Srichairatanakool, S., & Intharah, T.",
         venue: "Biomedical Signal Processing and Control, 107265.",
         doi: "10.1016/j.bspc.2024.107265",
-        metricsYear: "2025",
         quartile: "Q1",
         impactFactor: "5.7",
         citeScore: "13.0"
@@ -977,11 +973,10 @@ layout: null
       {
         type: "journal",
         year: 2024,
-        title: "A Compact Differential Dynamic Microscopy-based Device (cDDM): An Approach Tool for Early Detection of Hypercoagulable State in Transfusion-Dependent-Î²-Thalassemia Patients",
+        title: "A Compact Differential Dynamic Microscopy-based Device (cDDM): An Approach Tool for Early Detection of Hypercoagulable State in Transfusion-Dependent-\u03b2-Thalassemia Patients",
         authors: "Petiwathayakorn, T., Paradee, N., Hantrakool, S., Jarujareet, U., Intharah, T., Srichairatanakool, S., & Koonyosying, P.",
         venue: "ACS Applied Bio Materials.",
         doi: "10.1021/acsabm.4c00516",
-        metricsYear: "2024",
         quartile: "Q1",
         impactFactor: "4.7",
         citeScore: "9.0"
@@ -993,7 +988,6 @@ layout: null
         authors: "Srisomboon, S., Intharah, T., Jarujareet, U., Toneluck, A., & Panpisut, P.",
         venue: "PLOS ONE, 19(5), e0304156.",
         doi: "10.1371/journal.pone.0304156",
-        metricsYear: "2024",
         quartile: "Q1",
         impactFactor: "2.6",
         citeScore: "5.4"
@@ -1003,9 +997,8 @@ layout: null
         year: 2023,
         title: "DeepDDM: A compact deep-learning assisted platform for micro-rheological assessment of micro-volume fluids",
         authors: "Jarujareet, U., Wiratchawa, K., Panpisut, P., & Intharah, T.",
-        venue: "IEEE Access, 11, 68900â€“68910.",
+        venue: "IEEE Access, 11, 68900\u201368910.",
         doi: "10.1109/access.2023.3290496",
-        metricsYear: "2023",
         quartile: "Q1",
         impactFactor: "3.4",
         citeScore: "9.8"
@@ -1017,7 +1010,6 @@ layout: null
         authors: "Jarujareet, U., Pichayawaytin, G., Sripetch, P., Doljirapisit, N., Sumriddetchkajorn, S., Prempree, P., Chaitavon, K., Punpetch, P., & Amarit, R.",
         venue: "Journal of Chemical Education.",
         doi: "10.1021/acs.jchemed.2c00642",
-        metricsYear: "2023",
         quartile: "Q2",
         impactFactor: "2.5",
         citeScore: "4.8"
@@ -1029,7 +1021,6 @@ layout: null
         authors: "Amarit, R., Kopwitthaya, A., Pongsoon, P., Jarujareet, U., Chaitavon, K., Porntheeraphat, S., Sumriddetchkajorn, S., & Koanantakool, T.",
         venue: "PLOS ONE, 11(1), e0146414.",
         doi: "10.1371/journal.pone.0146414",
-        metricsYear: "2016",
         quartile: "Q1",
         impactFactor: "2.81"
       },
@@ -1114,13 +1105,6 @@ layout: null
         if (publication.citeScore) {
           metrics.append(createElement("span", "metric-badge", "CiteScore " + publication.citeScore));
         }
-        if (publication.metricsYear) {
-          const yearTag = createElement("span", "metric-badge", publication.metricsYear);
-          yearTag.title = publication.metricsYear.endsWith("*")
-            ? "Latest available 2025 JCR/Scopus metrics"
-            : "Journal metrics at publication year";
-          metrics.append(yearTag);
-        }
         card.append(metrics);
       }
 
@@ -1132,7 +1116,7 @@ layout: null
         link.setAttribute("aria-label", "Read " + publication.title + " (opens in a new tab)");
         link.append(
           document.createTextNode("Read publication "),
-          createElement("span", "arrow", "↗")
+          createElement("span", "arrow", "\u2197")
         );
         card.append(link);
       }
@@ -1154,8 +1138,7 @@ layout: null
             publication.doi || "",
             publication.quartile || "",
             publication.impactFactor ? "IF " + publication.impactFactor : "",
-            publication.citeScore ? "CiteScore " + publication.citeScore : "",
-            publication.metricsYear || ""
+            publication.citeScore ? "CiteScore " + publication.citeScore : ""
           ].join(" ").replace(/\s+/g, " ").toLocaleLowerCase();
 
           return searchable.includes(query);
