@@ -687,11 +687,11 @@ layout: null
             </a>
             <a href="https://orcid.org/0000-0002-3593-5733" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-orcid"/></svg>
-              ORCID â†—
+              ORCID
             </a>
             <a href="https://scholar.google.com/citations?hl=en&user=ZaeqYrwAAAAJ" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-scholar"/></svg>
-              Google Scholar â†—
+              Google Scholar
             </a>
           </div>
 
@@ -818,11 +818,11 @@ layout: null
         <div class="actions reveal">
           <a class="button secondary" href="https://orcid.org/0000-0002-3593-5733" target="_blank" rel="noopener noreferrer">
             <svg class="icon" aria-hidden="true"><use href="#icon-orcid"/></svg>
-            ORCID Profile â†—
+            ORCID Profile
           </a>
           <a class="button secondary" href="https://scholar.google.com/citations?hl=en&user=ZaeqYrwAAAAJ" target="_blank" rel="noopener noreferrer">
             <svg class="icon" aria-hidden="true"><use href="#icon-scholar"/></svg>
-            Google Scholar â†—
+            Google Scholar
           </a>
         </div>
       </div>
@@ -890,7 +890,7 @@ layout: null
         </div>
 
         <article class="grant reveal">
-          <div class="grant-year">2024â€“2026</div>
+          <div class="grant-year">2024-2026</div>
           <div>
             <h3>TRF Grant for New Researchers</h3>
             <p class="muted">National Research Council of Thailand (NRCT)</p>
@@ -1132,7 +1132,7 @@ layout: null
         link.setAttribute("aria-label", "Read " + publication.title + " (opens in a new tab)");
         link.append(
           document.createTextNode("Read publication "),
-          createElement("span", "arrow", "â†—")
+          createElement("span", "arrow", "↗")
         );
         card.append(link);
       }
